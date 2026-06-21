@@ -1,4 +1,4 @@
-# Module-2-Exercise-1
+
 # Module 2 - Exercise 1 - Akilou Mounkaila
 # Hazel's Housecleaning Service Charge Calculator
 
